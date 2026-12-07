@@ -1,10 +1,10 @@
 {
-    "version": "11.6.9",
+    "version": "11.7.2",
     "description": "",
     "homepage": "https://schollz.com/software/croc6",
     "license": "",
-    "url": "https://github.com/schollz/croc/releases/download/v11.6.9/croc_v11.6.9_Windows-64bit.zip",
-    "hash": "cfa73df2037df4649190737febd60613321e1dc3186d01ce403f61f00afe11e3",
+    "url": "https://github.com/schollz/croc/releases/download/v11.7.2/croc_v11.7.2_Windows-64bit.zip",
+    "hash": "d9b334b1d6d192828fc32b3d0e76094c8c30415852a0c4b8c323f52af0a1189f",
     "bin": "croc.exe",
     "checkver": {
         "github": "https://github.com/schollz/croc"
