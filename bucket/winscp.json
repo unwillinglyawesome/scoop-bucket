@@ -1,10 +1,10 @@
 {
-    "version": "6.7.1",
+    "version": "6.7.2",
     "description": "",
     "homepage": "https://winscp.net",
     "license": "",
-    "url": "https://downloads.sourceforge.net/project/winscp/WinSCP/6.7.1/WinSCP-6.7.1-Portable.zip",
-    "hash": "sha1:e0b0eec0b662d3d2927998f6e36201538df6d820",
+    "url": "https://downloads.sourceforge.net/project/winscp/WinSCP/6.7.2/WinSCP-6.7.2-Portable.zip",
+    "hash": "sha1:aecd524056952e8815d004960e5a878c2aef97a4",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\winscp.ini\")) {",
         "    @(",
