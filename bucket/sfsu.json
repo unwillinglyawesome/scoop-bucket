@@ -1,9 +1,9 @@
 {
-    "version": "1.18.2",
+    "version": "1.18.3",
     "homepage": "https://github.com/jewlexx/sfsu",
     "license": "",
-    "url": "https://github.com/jewlexx/sfsu/releases/download/v1.18.2/sfsu-x86_64.exe",
-    "hash": "4f2aac179933ed897b5c93c8d74bbf50d0b2654558be293f8e0464a2f832b728",
+    "url": "https://github.com/jewlexx/sfsu/releases/download/v1.18.3/sfsu-x86_64.exe",
+    "hash": "e6b7ca755a11c4bd36e3a7e77cc0c4c9e7aff1cca21262b56213f3e28c20174a",
     "bin": "sfsu.exe",
     "checkver": "github",
     "autoupdate": {
