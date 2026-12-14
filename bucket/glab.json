@@ -1,9 +1,9 @@
 {
-    "version": "1.138.0",
+    "version": "1.139.0",
     "homepage": "https://gitlab.com/gitlab-org/cli",
     "license": "",
-    "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_windows_amd64.zip",
-    "hash": "71861d71896de594bc20cc0dec21067fdd981187b85dafaa32096ab2436dc7af",
+    "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.139.0/downloads/glab_1.139.0_windows_amd64.zip",
+    "hash": "6668911d0648885488a1d3dbd3a5324e8ac55a993c55013bb498b6feb9e3d4a8",
     "bin": "bin\\glab.exe",
     "checkver": {
         "url": "https://gitlab.com/gitlab-org/cli/-/tags?format=atom",
