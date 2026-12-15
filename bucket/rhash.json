@@ -1,10 +1,10 @@
 {
-    "version": "1.4.6",
+    "version": "1.4.7",
     "homepage": "https://rhash.sourceforge.net/",
     "license": "",
-    "url": "https://downloads.sourceforge.net/project/rhash/rhash/1.4.6/rhash-1.4.6-win64.zip",
-    "hash": "sha1:b3f8ff5dc1426339b702affc2f5130e4d04beca5",
-    "extract_dir": "RHash-1.4.6-win64",
+    "url": "https://downloads.sourceforge.net/project/rhash/rhash/1.4.7/rhash-1.4.7-win64.zip",
+    "hash": "sha1:19ca76cbb715a49b836c5ae812202b1b3707ca2f",
+    "extract_dir": "RHash-1.4.7-win64",
     "bin": "rhash.exe",
     "checkver": {
         "sourceforge": "rhash/rhash"
