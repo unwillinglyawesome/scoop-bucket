@@ -1,9 +1,9 @@
 {
-    "version": "26.06",
+    "version": "26.07",
     "homepage": "https://7-zip.org/",
     "license": "",
-    "url": "https://www.7-zip.org/a/7z2606-x64.msi",
-    "hash": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
+    "url": "https://www.7-zip.org/a/7z2607-x64.msi",
+    "hash": "0b3eed0aafd44d1a22052d84f487ab563fc05ba46260c3181436f2b9f4c3b82b",
     "extract_dir": "Files\\7-Zip",
     "bin": [
         "7z.exe",
