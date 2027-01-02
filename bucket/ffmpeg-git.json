@@ -1,9 +1,9 @@
 {
-    "version": "1798811066",
+    "version": "1798897991",
     "homepage": "https://ffmpeg.org/",
     "license": "",
     "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip",
-    "hash": "0d557e5d54bca41fc0a9cc258dcfff48be60f99d07704006506cda428f0eb3f8",
+    "hash": "4a722eff1377a9cbadb2b9f4c73f19bab1e83fc02dfd80d1141032cb9cc7dcaf",
     "extract_dir": "ffmpeg-master-latest-win64-gpl",
     "bin": [
         "bin\\ffmpeg.exe",
